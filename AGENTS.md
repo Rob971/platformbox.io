@@ -142,7 +142,7 @@ CORE VALUES (Roberto, 2026-11-02, company-wide). All PlatformBox work follows st
 <!-- GENERATED — do not edit here. Source of truth: ~/Documents/Cline/Rules/
 <!-- Regenerate:  python3 ~/Documents/Cline/bin/build-rules.py
 <!-- Verify:      python3 ~/Documents/Cline/bin/check-rules.py
-<!-- rules-hash: 42b75a9d1301   built: 2026-11-19   tier: full (all sources) -->
+<!-- rules-hash: ed8390a01d4b   built: 2026-11-24   tier: full (all sources) -->
 
 Safety constraints take precedence.
 
@@ -280,9 +280,9 @@ user described? If not, it is not evidence: a blind check turns
     "wrong number"  -> the number itself
     "not installed" -> `which`; "does not exist" -> vendor docs/registry
     "fits the budget" -> `wc -c` before and after
-    empty output    -> the check did not run, never a pass
-Use the cheapest that can see it: tests > typecheck > lint > integration > runtime > manual.
-A claimed check must have real output.
+    empty/error/usage output -> did not run; never pass, never "none"
+Cheapest that can see it: tests > typecheck > lint > integration > runtime > manual.
+A claimed check needs real output.
 
 VERIFY THE CLAIM, NOT THE CODE
   Weak  worker report, not re-run
@@ -535,7 +535,7 @@ of rework remain against a ceiling of 0"), never a trend ("5% better").
 
 ### The three outcomes
 
-These are what the work is judged on. They follow from the four indicators below.
+What the work is judged on; it follows from the four indicators below.
 
 | | Definition | Ceiling |
 |---|---|---|
@@ -546,7 +546,7 @@ These are what the work is judged on. They follow from the four indicators below
 ### Task classes and their cost ceilings
 
 Declare the class in the first line of the ledger `task` field (`Q:`, `S:`,
-`D:`). No new column; `kpi.py` is unchanged.
+`D:`).
 
 | Class | Shape | Tool calls | Round-trips | ktokens |
 |---|---|---|---|---|
@@ -560,9 +560,9 @@ Doing D work on a Q request is the most expensive defect shape there is.
 
 ### Session boundaries (every agent, every session)
 
-Three limits bind a session: the context window, the session limit (~5 h on Pro)
-and the weekly limit. Every call re-reads the whole context, so cost per call
-grows as the window fills, and auto-compact (near 96%) is lossy.
+Three limits bind a session: context window, session limit (~5 h on Pro) and
+weekly limit. Every call re-reads the whole context, so cost grows as the window
+fills, and auto-compact (near 96%) is lossy.
 
 - FRESH OVER LONG. At 50% of the window finish the slice, write a handover of at
   most 15 lines to `.cline/handover-<date>.md` or memory, and ask for a new
@@ -570,8 +570,9 @@ grows as the window fills, and auto-compact (near 96%) is lossy.
 - BOUND OUTPUT. `| tail -n`, `| cut -c1-160`, `grep -c`: never print a whole file,
   log or diff when one line answers. Batch independent calls; serialize what uses
   a result, touches the same file or is irreversible; concurrency never skips a
-  gate. At most 3 polls of one thing, then a background task or hand the user
-  the command. Sub-agents only when a slice repays its cold start.
+  gate. At most 3 polls of one thing, then background it or hand the user the
+  command. Sub-agents only when a slice repays its cold start. Shell is zsh: run
+  loops and multi-line logic via `bash -s <<'EOF'`.
 - READ THE METERS. Codex Desktop reads live usage at session start and after
   each D task (300-min window = `session`, 10,080-min = `week`, `usedPercent`).
   Others read ctx with `python3 ~/Documents/Cline/bin/evolve.py ctx` and ask
