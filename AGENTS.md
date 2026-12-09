@@ -142,7 +142,7 @@ CORE VALUES (Roberto, 2026-11-02, company-wide). All PlatformBox work follows st
 <!-- GENERATED — do not edit here. Source of truth: ~/Documents/Cline/Rules/
 <!-- Regenerate:  python3 ~/Documents/Cline/bin/build-rules.py
 <!-- Verify:      python3 ~/Documents/Cline/bin/check-rules.py
-<!-- rules-hash: ed8390a01d4b   built: 2026-11-24   tier: full (all sources) -->
+<!-- rules-hash: 5076dd3fa895   built: 2026-12-09   tier: full (all sources) -->
 
 Safety constraints take precedence.
 
@@ -613,10 +613,9 @@ date  agent  task  turns  rework  q_asked  q_useful  claims  verified  rederiv  
 `dod_items` = DoD items at task start; `dod_met` = items whose proof ran and
 passed; both `?` if none were itemised.
 
-Every surface uses this schema and its ID from `bin/ledger_schema.py`:
-`claude`, `cline`, `deepseek`, `chatgpt`, or `codex-desktop`. Numeric fields use
+Every surface uses this schema and its ID from `bin/ledger_schema.py`. Numeric fields use
 `?` when unmeasured, `ktokens` `auto` = measured from the transcript; `self_init` is `yes` or `no`; `note` records the transferable
-shape. If the writer is unreachable, STOP rather than inventing another path.
+shape. Missing `~/Documents/Cline` (CI, cloud, another machine) is not unreachable: skip the row, say so in OPEN. A present writer that fails IS: STOP.
 
 `python3 Cline/bin/kpi.py` prints the overall gaps and one coverage-aware row per
 declared agent, including silent agents. `?` renders unavailable, never zero.
