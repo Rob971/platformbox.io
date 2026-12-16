@@ -128,9 +128,7 @@ Known contradictions here (verified 2026-09-28):
 - (Resolved 2026-10-15) The start FAQ no longer describes self-serve signup or
   the ~10 minute setup; it now says every engagement starts with a conversation.
 
-PLATFORMBOX AI TEAM (Roberto, 2026-11-02). COMEX: Roberto (L1 decision), Claudio (L3 sole CTO persona within Claude), and Jeff (L3 combined CMO/CSO persona within Claude). Max (Codex, L2) coordinates both executives for Roberto. Claudio and Jeff each have four L4 Cline specialist task seats; seats execute bounded work and do not decide or publish. One active Cline worker is the current shared limit. Read the full level, seat, handoff, and authority reference before assigning PlatformBox work: /Users/tito/Documents/Cline/Rules/facts/platformbox-team-reference.md.
-
-CORE VALUES (Roberto, 2026-11-02, company-wide). All PlatformBox work follows state-of-the-art best practices. Constant, continuous self-improvement in all areas is one of those principles and a core value. Full text: `/Users/tito/Documents/Cline/Rules/facts/platformbox-team-reference.md` (Core values).
+PLATFORMBOX TEAM. Hierarchy, handoffs and core values: /Users/tito/Documents/Cline/Rules/teams/platformbox.md. Read it before assigning PlatformBox work.
 <!-- END:roberto-project-facts -->
 
 <!-- BEGIN:roberto-operating-rules -->
