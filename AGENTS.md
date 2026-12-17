@@ -140,7 +140,7 @@ PLATFORMBOX TEAM. Hierarchy, handoffs and core values: /Users/tito/Documents/Cli
 <!-- GENERATED — do not edit here. Source of truth: ~/Documents/Cline/Rules/
 <!-- Regenerate:  python3 ~/Documents/Cline/bin/build-rules.py
 <!-- Verify:      python3 ~/Documents/Cline/bin/check-rules.py
-<!-- rules-hash: 5076dd3fa895   built: 2026-12-09   tier: full (all sources) -->
+<!-- rules-hash: de6e3ac4a64e   built: 2026-12-17   tier: full (all sources) -->
 
 Safety constraints take precedence.
 
@@ -637,7 +637,7 @@ readily as for you.
 ### Delegation: Cline only
 
 Implementation and worker tasks go ONLY to Cline (deepseek-v4-flash) through
-`claude-cto/cline-dispatch.sh`: one worker, no push credentials, model proven
+`Cline/dispatch/cline-dispatch.sh`: one worker, no push credentials, model proven
 from the task record. No native subagents, spawn or teams. Dispatcher or model
 unverified: BLOCKED with the brief. A worker's DONE is a claim (03).
 
