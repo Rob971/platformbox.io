@@ -62,7 +62,7 @@ export function AssessmentPage() {
               <p className="mb-3 text-xs font-medium uppercase tracking-[0.2em] text-foreground-tertiary">The decision surface</p>
               <h2 className="text-3xl font-semibold tracking-tight text-foreground sm:text-4xl">Five questions worth €2,500.</h2>
               <p className="mt-3 text-sm leading-relaxed text-foreground-tertiary sm:text-base">
-                The Assessment turns a broad platform conversation into five explicit decisions.
+                The Assessment turns a broad platform conversation into the decisions in front of you, each answered with evidence.
               </p>
             </FadeIn>
             <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-5">
@@ -153,7 +153,7 @@ export function AssessmentPage() {
           <div className="mx-auto max-w-5xl px-6 py-16 md:py-24">
             <FadeIn className="mb-10 text-center">
               <p className="mb-3 text-xs font-medium uppercase tracking-[0.2em] text-foreground-tertiary">The process</p>
-              <h2 className="text-3xl font-semibold tracking-tight text-foreground sm:text-4xl">Discovery → Evidence → Analysis → Recommendation → Decision Brief</h2>
+              <h2 className="text-3xl font-semibold tracking-tight text-foreground sm:text-4xl">Fit Call → Kickoff → Access → Decision Meeting → Recap &amp; Checkpoint</h2>
             </FadeIn>
             <div className="grid gap-4 md:grid-cols-5">
               {assessmentProduct.process.map((step, i) => (
