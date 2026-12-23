@@ -129,7 +129,7 @@ export const howItWorks = {
       title: "Platform Assessment",
       text: "Every engagement starts with a conversation with Roberto. If it is the right next step, the €2,500 Platform Readiness Assessment (3–5 working days once PlatformBox starts it) maps your current state and recommends the right next step before you commit to implementation.",
       outcomes: [
-        "Assessment produces an independent fit decision",
+        "Assessment produces a clear fit decision",
         "Paid Assessment maps current-state & target architecture",
         "Fixed-price proposal or honest no-go — credited toward the recommended engagement",
       ],
@@ -685,7 +685,7 @@ export const notIncluded = {
 
 export const finalCta = {
   headline: "Start with a conversation.",
-  sub: "Then the Platform Readiness Assessment, if it is the right next step. €2,500 · Mandatory first step · Independent recommendation before implementation.",
+  sub: "Then the Platform Readiness Assessment, if it is the right next step. €2,500 · Mandatory first step · A clear recommendation before implementation.",
 } as const;
 
 export const pricing = {
