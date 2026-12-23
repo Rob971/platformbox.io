@@ -48,7 +48,7 @@ export function AssessmentPage() {
         <section className="border-y border-accent/20 bg-accent/[0.04]">
           <div className="mx-auto max-w-4xl px-6 py-12 text-center md:py-16">
             <FadeIn>
-              <p className="text-xs font-medium uppercase tracking-[0.2em] text-accent">Independence is part of the product</p>
+              <p className="text-xs font-medium uppercase tracking-[0.2em] text-accent">An honest answer is part of the product</p>
               <p className="mx-auto mt-4 max-w-3xl text-xl font-semibold leading-relaxed text-foreground sm:text-2xl">
                 {assessmentProduct.independence}
               </p>
